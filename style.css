@@ -6,7 +6,7 @@
 header {
     width: 100%;
     height:200px;
-    background-color: rgb(205, 146, 75);
+    /* background-color: rgb(205, 146, 75); */
 }
 .background {
     background-image:url(Bai2/background.png) ;
@@ -56,7 +56,7 @@ nav a {
 section {
     /* background-color: aqua; */
     width: 80%;
-    height: 800px;
+    height: 750px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -105,7 +105,7 @@ section {
 }
 aside {
     width: 20%;
-    height: 800px;
+    height: 750px;
     justify-content: center;
     padding:0 20px ;
     display: flex;
